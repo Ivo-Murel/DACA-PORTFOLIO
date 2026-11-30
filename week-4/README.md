@@ -8,6 +8,7 @@ Grupitöö:
 - Minu roll - Inventory tabeli analüüs, lisaks products products + sales tabelid 
 - Analüüsisin tootekategooriaid, laoseisu ja müüdud vs laos suhteid.
 - Kasutasin GROUP BY, HAVING ja window functions, et leida probleemsed kategooriad.
+- AI aitas parandada koode. 
 
 Peamised leiud
 - Kõige kõrgema keskmise hinnaga müüakse jalanõusid
