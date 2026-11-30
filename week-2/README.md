@@ -49,6 +49,8 @@ Käesolev raport annab ülevaate `sales` tabeli andmekvaliteedi auditist ja läb
 3. Puuduvad customer_id (e-poe müük): Müükide kuupäevad ja summad on küll olemas, kuid tühjad väljad takistavad kliendipõhiseid analüüse (näiteks KES on parimad kliendid või kui palju klient on kokku ostnud). Toomas peaks uurima, kas neid andmeid on võimalik tagantjärele logidest või teistest tabelitest taastada.
 4. E-poe store location on NULL, selguse ja arusaaavuse mõttes võiks “location” tähis samuti olla ONLINE, sarnaselt nagu see on “channel-il”.  
 
+![2. nädala isiklikud tulemused](individual/Week2_results_screenshot.jpg)
+
 ## Meeskonna töö
 - [Vaata meeskonnatöö esitlust siit](https://docs.google.com/presentation/d/17zH0yna0C4xXgK4qMWkMrlxvIhGTtx_2h1xMmsGTgLI/edit?slide=id.h5149412c77256a12_1_46#slide=id.h5149412c77256a12_1_46)
 - [Vaata meeskonna TOODE repot siit](https://github.com/Ivo-Murel/TOODE/tree/main)
@@ -57,4 +59,6 @@ Käesolev raport annab ülevaate `sales` tabeli andmekvaliteedi auditist ja läb
 Individual
 - `week2_sales_cleaning.sql` -- minu SQL päringud
 - `week2_results_screenshot.png` -- tulemuste pilt
+
+- ![2. nädala grupitöö tulemused](team/Ivo-%20Week2%20-%20Grupit%C3%B6%C3%B6%20-%20screenshotid.jpg)
 
