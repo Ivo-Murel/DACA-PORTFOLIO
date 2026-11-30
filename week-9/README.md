@@ -1,8 +1,9 @@
 # Isiklik töö
 
-** Lasin AI-l teha Wordi faili kujundust visuaalselt paremaks ning ka lühemaks. 
-** Valisin välja kolm parimat tööd minu enda arvates
-** Valisin endale Roll C-  Personalijuht
+- Lasin AI-l teha Wordi faili kujundust visuaalselt paremaks ning ka lühemaks.
+- Valisin välja kolm parimat tööd minu enda arvates.
+- Minul oli **Roll C – personalijuht**.
+
 
 ## Osa 1: Värbamisjuhend
 
