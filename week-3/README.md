@@ -35,3 +35,9 @@ Selles repositooriumis on lahendatud neli peamist ärianalüüsi küsimust Anna 
   * **Tallinn:** Tõuseb esile suurima aktiivsusega – **1007 aktiivset klienti**.
   * **Tehingud ja käive:** Kokku tehti **3601 tellimust**, mille kogukäive ulatus **1 miljoni euroni**.
   * **Keskmine ostukorv:** Keskmise tellimuse suuruseks kujunes **279 €**.
+
+## ISIKLIKU TÖÖ EKRAANIPILDID
+![3. nädala isiklikud tulemused](individual/week3_%20screenshots.jpg)
+
+## GRUPITÖÖ EKRAANIPILDID
+![3. nädala grupitöö tulemused](team/week3_roll_b_kadunud_kliendid.jpg)
