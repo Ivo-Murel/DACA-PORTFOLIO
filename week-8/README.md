@@ -41,6 +41,9 @@ ISIKLIK TÖÖ
   - **At Risk segment:** Vajab kohest tagasivõitmise kampaaniat (personaalsed soodustused), et vältida klientide lahkumist enne nende lõplikku kaotamist.
   - Osad koodid vajasid muutmist, sest juhendis oli puudusi.
 ---
+
+![8. nädala isiklikud tulemused](individual/Week8_screenshots_IT.jpg)
+
 GRUPITÖÖ
 ---
 ## Meeskond TOODE
