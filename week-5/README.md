@@ -1,7 +1,9 @@
 # 5. nädal | UrbanStyle – Power BI visualiseerimine
 
 ### 📌 Projekti ülevaade
-Viiendal nädalal keskendusime SQL-iga analüüsitud andmete visuaalsele esitamisele Power BI Desktop keskkonnas. Koostasime interaktiivsed juhtimislauad (*dashboards*) UrbanStyle meeskonna erinevatele osapooltele (CEO, turundus, operatsioonid).
+- Viiendal nädalal keskendusime SQL-iga analüüsitud andmete visuaalsele esitamisele Power BI Desktop keskkonnas. 
+- Koostasime interaktiivsed juhtimislauad (*dashboards*) UrbanStyle meeskonna erinevatele osapooltele (CEO, turundus, operatsioonid).
+- Kasutasin Google AI Studio abi leidmaks Power BI raportist kiiremini ülesse õigeid filtreid ja tabeliformaate
 
 ---
 
