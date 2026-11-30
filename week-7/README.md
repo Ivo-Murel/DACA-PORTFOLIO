@@ -99,7 +99,9 @@ Tulemuste põhjal koostame soovitused UrbanStyle'i tootejuhile Marko Saarele.
 - **RFM Kliendisegmendid:**
   - **VIP Champions (466 klient):** Genereerivad valdava osa (kuni 60–70%) ettevõtte kogutulust.
   - **At Risk segment:** Vajab kohest tagasivõitmise kampaaniat (personaalsed soodustused), et vältida klientide lahkumist enne nende lõplikku kaotamist.
-  - Osad koodid vajasid muutmist, sest juhendis oli puudusi. 
+  - Osad koodid vajasid muutmist, sest juhendis oli puudusi.
+ 
+  - ![7. nädala isiklikud tulemused](individual/Week7_screenshots_individuaalne.jpg)
 
 
 
