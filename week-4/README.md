@@ -1,14 +1,17 @@
 Nädal 4 
 
-Agregaatfunktsioonid: COUNT, SUM, AVG, MIN, MAX
+- Agregaatfunktsioonid: COUNT, SUM, AVG, MIN, MAX
+- AI aitas parandada ja kirjutada koode.
+- Rakendasin CTE-sid (WITH) ja aknafunktsioonidega (LAG, ROW_NUMBER, SUM() OVER) ajatrendide ja järjestuste arvutamiseks.
+- Sooduskampaaniate mõju ja laoseisud vastavad andmebaasi kirjetele.
 
 Mida mina tegin selle nädala jooksul:
 
-Grupitöö:
+GRUPITÖÖ:
 - Minu roll - Inventory tabeli analüüs, lisaks products products + sales tabelid 
 - Analüüsisin tootekategooriaid, laoseisu ja müüdud vs laos suhteid.
 - Kasutasin GROUP BY, HAVING ja window functions, et leida probleemsed kategooriad.
-- AI aitas parandada koode. 
+
 
 Peamised leiud
 - Kõige kõrgema keskmise hinnaga müüakse jalanõusid
@@ -17,9 +20,12 @@ Peamised leiud
 - Inventory tabel on “õhku täis”, andmebaasi/importimise viga.
 - Kuna laovarud või müüginumbrid on valed, muudab see küsitavaks ka kogu ülejäänud andmete/müükide õigsuse. 
 
+- [Vaata meeskonnatöö esitlust siit](https://docs.google.com/presentation/d/1NEEeLFbxaILTYv0__Oxeff_V8zb6N4MpVi6k0TyTfrk/edit?slide=id.p#slide=id.p)
+- [Vaata meeskonna TOODE repot siit](https://github.com/Ivo-Murel/TOODE/tree/main)
+
 ![4. nädala grupitöö tulemused](team/Week4_Ivo_grupit%C3%B6%C3%B6_printscreen.jpg)
 
-Individuaalne töö:
+INDIVIDUAALNE TÖÖ: 
 1. Grupeeritud andmed kasutades GROUP BY lauseid
 2. Filtreertud grupeeritud tulemused HAVING klausliga ja eristus WHERE klausliga
 3. Struktureeritud keerulisemad päringuid CTE-de ja window function'itega
@@ -37,14 +43,12 @@ Peamised leiud:
 - TOP klient on Tiina Pärn, kelle ostude kogukäive on 27K0€
 - Suurima käibega toode on "Õhuline sünteetiline sporditossud" 27 347€, sama toode on ka parima marginaliga 10,5K€
 
+
+![4. nädala isiklikud tulemused](Individual/Individuaalne_kodut%C3%B6%C3%B6-screenshots.jpg)
+
 ## Failid
 Individual
 - `week4.sql` -- minu SQL päringud
 - `week4_screenshot.png` -- tulemuste pilt
 - 'readme.md
 
-![4. nädala isiklikud tulemused](Individual/Individuaalne_kodut%C3%B6%C3%B6-screenshots.jpg)
-
-## Meeskonna töö
-- [Vaata meeskonnatöö esitlust siit](https://docs.google.com/presentation/d/1NEEeLFbxaILTYv0__Oxeff_V8zb6N4MpVi6k0TyTfrk/edit?slide=id.p#slide=id.p)
-- [Vaata meeskonna TOODE repot siit](https://github.com/Ivo-Murel/TOODE/tree/main)
