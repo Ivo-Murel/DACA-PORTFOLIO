@@ -16,6 +16,7 @@ Peamised leiud
 - Inventory tabel on “õhku täis”, andmebaasi/importimise viga.
 - Kuna laovarud või müüginumbrid on valed, muudab see küsitavaks ka kogu ülejäänud andmete/müükide õigsuse. 
 
+![4. nädala grupitöö tulemused](team/Week4_Ivo_grupit%C3%B6%C3%B6_printscreen.jpg)
 
 Individuaalne töö:
 1. Grupeeritud andmed kasutades GROUP BY lauseid
@@ -40,6 +41,8 @@ Individual
 - `week4.sql` -- minu SQL päringud
 - `week4_screenshot.png` -- tulemuste pilt
 - 'readme.md
+
+![4. nädala isiklikud tulemused](Individual/Individuaalne_kodut%C3%B6%C3%B6-screenshots.jpg)
 
 ## Meeskonna töö
 - [Vaata meeskonnatöö esitlust siit](https://docs.google.com/presentation/d/1NEEeLFbxaILTYv0__Oxeff_V8zb6N4MpVi6k0TyTfrk/edit?slide=id.p#slide=id.p)
