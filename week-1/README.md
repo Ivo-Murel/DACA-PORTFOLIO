@@ -11,10 +11,10 @@
 
 ## Failid
 Individual
-- `week1_exploration.sql` -- minu SQL päringud
-- `week1_results_screenshot.png` -- tulemuste pilt
+![1. nädala päringute tulemused](individual/week1_results_screenshot.jpg)
 Team
 - `week1_data_landscape.md' -- viide meeskonnatöö kaustale ja esitlus
+![1. nädala grupitöö tulemused](team/Week%201%20grupit%C3%B6%C3%B6%20screenshot.jpg)
 
 ## Meeskonna töö
 - [Vaata meeskonnatööd siit](https://github.com/Ivo-Murel/TOODE/tree/main/Week-1%20)
