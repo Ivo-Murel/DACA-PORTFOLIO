@@ -2,11 +2,27 @@
  
 **Programm:** Data Analyst Career Accelerator (DACA)
 **Osaleja:** Ivo Murel	
-**Algus:** 23.09.2026
+**Kestus:** 23.09.-04.12.2026
  
 ## Kirjeldus
  
 See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot. Olen müügi ja turunduse taustaga, liitusin DACA programmiga, sest IT maailm ja sellega seonduv on aastaid huvi pakkunud ning tundsin, et andmete analüüs pakub huvi ja eesmärk on rakendada seda ka tööalaselt. 
+
+
+## ## Äriprobleem
+
+Simuleeritud UrbanStyle'i müügi-, kliendi-, toote-, laoseisu- ja turundusandmed on sageli killustatud eri allikatesse ning sisaldavad puuduvaid andmevälju, duplikaate, ebatäpseid kirjeid ja määramata tunnuseid (nt puuduv kliendi ID, määramata lojaalsustase või turunduskanal). Puhastamata ja seostamata andmete pealt tehtud analüüs moonutab müügitulemusi, laovajadust ja turundustegevuste tasuvust, viies ebatäpsete äriotsusteni.
+
+## Eesmärk
+
+Ühendada äriline vaade andmepõhise tõendusega — ilma andmekvaliteedi lünkade ja varjatud moonutusteta on keeruline hinnata kliendisegmente (sh VIP-kliente ja riskikliente), ennetada laopuudust või jaotada turundus- ja müügieelarvet sinna, kus on tegelik mõju. DACA õppeportfoolio eesmärk on näidata praktilist töövoogu alates toorandmete korrastamisest kuni selgete ja kontrollitud järeldusteni.
+
+## Millega tegeleme
+
+Kogu 10-nädalase DACA tsükli ja portfoolio raames tegeleme andmete ettevalmistamise, analüüsi ja esitamisega:
+* **Andmete ühendamine ja puhastamine (SQL, Python / `pandas`):** tabelite ühendamine, võtmeväljade ja reeglite kontroll, vigaste või puuduvate kirjete eemaldamine ning järelejäänud andmelünkade kaardistamine.
+* **Kliendianalüüs ja segmenteerimine (RFM):** ostukäitumise, kliendiväärtuse, korduvostude ja riskiklientide eristamine.
+* **Visuaalne aruandlus ja automatiseerimine (Power BI, Pythoni *pipeline*, Git/GitHub):** interaktiivsete töölaudade loomine, korduvate töövoogude korrastamine ning tulemuste dokumenteerimine ja esitlemine äriotsuste toetamiseks.
 
 ## Oskused
  
@@ -18,11 +34,9 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot. Olen müügi 
 ## Projektid
  
 ### Week 0: Onboarding
-- GitHub seadistamine ✅
-- Supabase seadistamine ✅
-- Notebook LM seadistamine ✅
-- **Minu panus meeskonnatöös:** Seadistasin meeskonna repositooriumi ja osalesin Team Charteri loomises.✅
-* **Meeskonna ühine töö:** [TOODE repo - UrbanStyle Tootemeeskond](https://github.com/Ivo-Murel/TOODE) ✅
+- GitHub seadistamine 
+- Supabase seadistamine 
+- Notebook LM seadistamine 
  
 ### Week 1: SQL Põhitõed
 - SQL süntaksi alused: SELECT, WHERE, ORDER BY, LIMIT, DISTINCT
@@ -54,8 +68,10 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot. Olen müügi 
 - CV, LinkedIn optimeerimine, DA turu ülevaade (56+ rolli), tööandja perspektiiv
 
 ### Week 10: Portfolio & Career
-- GitHub portfoolio optimeerimine: Profile README, pinned repos, 5-min pitch struktuur
- 
+- GitHub portfoolio optimeerimine: Profile README, pinned repos.
+
+* **Meeskonna ühine töö:** [TOODE repo - UrbanStyle Tootemeeskond](https://github.com/Ivo-Murel/TOODE)
+  
 ## Kontakt
  
 - **GitHub:** [github.com/Ivo-Murel](https://github.com/Ivo-Murel)
