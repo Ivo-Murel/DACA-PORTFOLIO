@@ -9,7 +9,7 @@
 See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot. Olen müügi ja turunduse taustaga, liitusin DACA programmiga, sest IT maailm ja sellega seonduv on aastaid huvi pakkunud ning tundsin, et andmete analüüs pakub huvi ja eesmärk on rakendada seda ka tööalaselt. 
 
 
-## ## Äriprobleem
+## Äriprobleem
 
 Simuleeritud UrbanStyle'i müügi-, kliendi-, toote-, laoseisu- ja turundusandmed on sageli killustatud eri allikatesse ning sisaldavad puuduvaid andmevälju, duplikaate, ebatäpseid kirjeid ja määramata tunnuseid (nt puuduv kliendi ID, määramata lojaalsustase või turunduskanal). Puhastamata ja seostamata andmete pealt tehtud analüüs moonutab müügitulemusi, laovajadust ja turundustegevuste tasuvust, viies ebatäpsete äriotsusteni.
 
@@ -17,12 +17,13 @@ Simuleeritud UrbanStyle'i müügi-, kliendi-, toote-, laoseisu- ja turundusandme
 
 Ühendada äriline vaade andmepõhise tõendusega — ilma andmekvaliteedi lünkade ja varjatud moonutusteta on keeruline hinnata kliendisegmente (sh VIP-kliente ja riskikliente), ennetada laopuudust või jaotada turundus- ja müügieelarvet sinna, kus on tegelik mõju. DACA õppeportfoolio eesmärk on näidata praktilist töövoogu alates toorandmete korrastamisest kuni selgete ja kontrollitud järeldusteni.
 
-## Millega tegeleme
+## Kokkuvõte tegevustest
 
 Kogu 10-nädalase DACA tsükli ja portfoolio raames tegeleme andmete ettevalmistamise, analüüsi ja esitamisega:
 * **Andmete ühendamine ja puhastamine (SQL, Python / `pandas`):** tabelite ühendamine, võtmeväljade ja reeglite kontroll, vigaste või puuduvate kirjete eemaldamine ning järelejäänud andmelünkade kaardistamine.
 * **Kliendianalüüs ja segmenteerimine (RFM):** ostukäitumise, kliendiväärtuse, korduvostude ja riskiklientide eristamine.
 * **Visuaalne aruandlus ja automatiseerimine (Power BI, Pythoni *pipeline*, Git/GitHub):** interaktiivsete töölaudade loomine, korduvate töövoogude korrastamine ning tulemuste dokumenteerimine ja esitlemine äriotsuste toetamiseks.
+* **AI oli läbivalt abiliseks koodide, graafikute jms loomisel ja kontrollimisel. 
 
 ## Oskused
  
